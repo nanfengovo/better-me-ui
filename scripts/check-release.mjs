@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 const root = new URL("../", import.meta.url);
 const allowedSourceFiles = [
-  ".gitignore","LICENSE","NOTICE","README.md","package.json","pnpm-lock.yaml","pnpm-workspace.yaml","tsconfig.json",
+  ".github/workflows/ci.yml",".gitignore","LICENSE","NOTICE","README.md","package.json","pnpm-lock.yaml","pnpm-workspace.yaml","tsconfig.json",
   "examples/RadioStory.tsx","licenses/shadcn-MIT.txt",
   "scripts/copy-assets.mjs","scripts/check-release.mjs",
   "src/index.ts","src/catalog/index.ts","src/catalog/radio.manifest.json","src/catalog/provenance.json",
