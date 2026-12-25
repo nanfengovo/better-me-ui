@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "name": "Radio",
+  "category": "input",
+  "version": "1.0.0",
+  "summary": "Card-style single-choice group with radio indicator, accent highlight, and arrow-key navigation.",
+  "aliases": ["radio", "radiogroup", "choice", "choices"],
+  "promptUsage": "Radio(label?, options=[string|number|{value,label,description?,tone?,disabled?}], value, onChange, disabled?, layout=\"column\"|\"grid\")",
+  "designRules": ["Always use Radio (or Tabs for 2–4 short modes) for mutually exclusive choices; never use plain Button stacks."],
+  "props": {
+    "label": { "type": "string", "required": false },
+    "options": {
+      "required": true,
+      "type": "array",
+      "item": "string | finite number | { value: string|finite number, label: string, description?: string, tone?: neutral|good|bad, disabled?: boolean }",
+      "uniqueScalarValues": true
+    },
+    "value": { "type": "string | finite number | null", "required": true },
+    "layout": { "enum": ["column", "grid"], "default": "column" },
+    "disabled": { "type": "boolean", "default": false }
+  },
+  "events": [
+    { "name": "onChange", "payload": "string | finite number", "effect": "local-state", "required": true }
+  ],
+  "accessibility": {
+    "groupRole": "radiogroup",
+    "optionRole": "radio",
+    "labelRequired": true,
+    "selectionOwner": "consumer",
+    "rovingTabStop": true,
+    "keyboard": ["Tab", "Space", "Enter", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home", "End"],
+    "disabledOptionSkipped": true,
+    "reducedMotionCss": true
+  },
+  "tokenBindings": ["--ui-surface", "--ui-surface-raised", "--ui-border", "--ui-border-strong", "--ui-text", "--ui-text-muted", "--ui-accent", "--ui-accent-soft", "--ui-focus", "--ui-danger", "--ui-danger-soft", "--ui-good", "--ui-good-soft"],
+  "adapters": [
+    { "lane": "trusted-react-web", "status": "candidate", "implementation": "Radio / TrustedRadioItem" },
+    { "lane": "l1.5-native", "status": "proposed", "mapping": "host accepted projection supplies value/disabled and dispatches an approved local event" },
+    { "lane": "program-ui", "status": "proposed", "mapping": "TrustedRadioItem is suitable for host accepted choice projections" },
+    { "lane": "l1-a2ui", "status": "unmapped" },
+    { "lane": "l2-isolated", "status": "unmapped" },
+    { "lane": "mcp-app", "status": "unmapped" }
+  ],
+  "sourceTrust": "reviewed-static-candidate-no-runtime-install"
+}

@@ -1,0 +1,18 @@
+BetterMe UI Library (local pre-release candidate)
+Copyright 2026 BetterMe Contributors
+
+Source extraction from BetterMe (https://github.com/nanfengovo/better-me),
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Reference: shadcn/ui (MIT, Copyright (c) 2023 shadcn)
+https://github.com/shadcn-ui/ui/blob/4c65c4d1f19c4bd08b52eb8f24e067fbe89a5da7/apps/v4/registry/new-york-v4/ui/radio-group.tsx
+Full corresponding license: licenses/shadcn-MIT.txt
+
+TrustedRadioItem is the BetterMe-controlled equivalent inspired by shadcn's
+RadioGroupItem design, not a direct import or installed Radix component.
+No upstream implementation beyond the listed reference is bundled.
+
+Modifications by BetterMe Contributors: scope-safe standalone theme adapter,
+controlled React Radio group, scoped styles, semantic JSON metadata, tests,
+and standalone build packaging. Existing theme palettes are reproduced from
+the BetterMe Apache-2.0 source without carrying account, Host, or private data.

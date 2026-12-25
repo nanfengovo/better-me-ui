@@ -1,0 +1,4 @@
+packages:
+  - "."
+overrides:
+  happy-dom>ws: 8.22.0

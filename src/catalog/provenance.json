@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "project": "BetterMe",
+  "repository": "https://github.com/nanfengovo/better-me",
+  "sourceRevision": "local working tree; exact content hashes, not committed or published",
+  "license": "Apache-2.0",
+  "extractions": [
+    {
+      "sourcePath": "apps/web/src/components/agent-workspace/TrustedRadioItem.tsx",
+      "sourceSha256": "1e705570ebb5d9f8bfd536f6c6d4160363c7d6f1156bc349e32c0a28216c3351",
+      "targetPath": "src/primitives/TrustedRadioItem.tsx",
+      "targetSha256": "1e705570ebb5d9f8bfd536f6c6d4160363c7d6f1156bc349e32c0a28216c3351",
+      "transformation": "exact"
+    },
+    {
+      "sourcePath": "apps/web/src/themes/workspace-theme.json",
+      "sourceSha256": "6f75268eacf084dc1c7ff35c93786e94ae8c81342cb95c8e7eba9af158c4ab58",
+      "targetPath": "src/themes/workspace-theme.json",
+      "targetSha256": "6f75268eacf084dc1c7ff35c93786e94ae8c81342cb95c8e7eba9af158c4ab58",
+      "transformation": "exact"
+    },
+    {
+      "sourcePath": "apps/web/src/themes/workspace-theme.ts",
+      "sourceSha256": "daceaffcddc71c405521b1cfc27507033c69346cd594cf2391fe22ff665f252b",
+      "targetPath": "src/themes/workspace-theme.ts",
+      "targetSha256": "08e7db604af176a8415d2f7d38af18fc820bbac57299669e156236e06ca7a8c8",
+      "transformation": "JSON ESM import attribute only"
+    },
+    {
+      "sourcePath": "apps/web/src/components/agent-workspace/interactive-ui-catalog.css",
+      "sourceSha256": "4beb05a46cdc9b587dc2cb5bbf2f63d6f2f0f4552672eac38a2a0eda2709d589",
+      "targetPath": "src/styles/radio.css",
+      "targetSha256": "2874dc502ec229b3e170c9d256196f7859d4185dc28dbffdf6e4268bc5031908",
+      "transformation": "Radio selectors/styles only, namespace, token/focus/motion adaptation"
+    },
+    {
+      "sourcePath": "packages/agent-contracts/src/ui-catalog-registry.ts",
+      "sourceSha256": "cf12b2f96227043ea3bc5d1987b5cd9cff20bdb322de2d6cb50d72daa3ab842c",
+      "targetPath": "src/catalog/radio.manifest.json",
+      "targetSha256": "189c435138f3b85ef1f69950f43337b3bc7821ac06d9f871d04224c4d3749991",
+      "transformation": "Radio entry only, standalone prop/event/theme/adapter descriptor"
+    }
+  ],
+  "upstreamReferences": [
+    {
+      "repository": "https://github.com/shadcn-ui/ui",
+      "commit": "4c65c4d1f19c4bd08b52eb8f24e067fbe89a5da7",
+      "path": "apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+      "license": "MIT",
+      "notice": "licenses/shadcn-MIT.txt",
+      "noticeSha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "role": "Reference design; no direct upstream implementation or Radix runtime copied"
+    }
+  ]
+}

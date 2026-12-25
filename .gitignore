@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.pack/
+coverage/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.pem
+*.key
