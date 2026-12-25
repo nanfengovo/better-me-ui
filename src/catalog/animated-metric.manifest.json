@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "name": "AnimatedMetric",
+  "version": "1.0.0",
+  "category": "display",
+  "summary": "Localized passive metric with decorative interpolation between accepted numeric values.",
+  "aliases": ["animated-number", "metric", "number-display"],
+  "promptUsage": "AnimatedMetric(label, value, unit?, locale?, fractionDigits=0, reserveIntegerDigits=3, motion=auto)",
+  "designRules": [
+    "Use only for accepted values that benefit from brief visual transition, not for inferred or fabricated progress.",
+    "Do not use intermediate animation frames as state, grading, evidence, or an action.",
+    "Do not use for high-frequency scrubbing or rapidly changing telemetry; use motion=none there.",
+    "Reserve integer digits for the expected magnitude and honor reduced motion."
+  ],
+  "props": {
+    "label": {"type": "non-empty string", "required": true},
+    "value": {"type": "finite number", "required": true, "maximumAbsoluteValue": 9007199254740991},
+    "unit": {"type": "string", "required": false},
+    "locale": {"type": "BCP 47 locale string", "default": "en-US"},
+    "fractionDigits": {"type": "integer", "minimum": 0, "maximum": 6, "default": 0},
+    "reserveIntegerDigits": {"type": "integer", "minimum": 1, "maximum": 16, "default": 3},
+    "motion": {"enum": ["auto", "none"], "default": "auto"}
+  },
+  "events": [],
+  "accessibility": {
+    "labelRequired": true,
+    "acceptedValueOnly": true,
+    "intermediateFramesAriaHidden": true,
+    "liveRegion": false,
+    "reducedMotion": true
+  },
+  "motionTokens": {"metricDurationMs": 240},
+  "tokenBindings": ["--ui-text", "--ui-text-muted"],
+  "adapters": [
+    {"lane": "trusted-react-web", "status": "candidate", "implementation": "AnimatedMetric"},
+    {"lane": "l1.5-native", "status": "proposed", "mapping": "Host approved numeric state; decoration remains local"},
+    {"lane": "program-ui", "status": "proposed", "mapping": "Host approved numeric state; decoration remains local"},
+    {"lane": "l1-a2ui", "status": "unmapped"},
+    {"lane": "l2-isolated", "status": "unmapped"},
+    {"lane": "mcp-app", "status": "unmapped"}
+  ],
+  "sourceTrust": "reviewed-static-candidate-no-runtime-install",
+  "story": {"entry": "examples/AnimatedMetricStory.tsx", "component": "AnimatedMetricStory", "syntheticOnly": true}
+}

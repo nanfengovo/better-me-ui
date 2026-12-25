@@ -51,5 +51,32 @@
       "noticeSha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
       "role": "Reference design; no direct upstream implementation or Radix runtime copied"
     }
+  ],
+  "originalImplementations": [
+    {
+      "candidateBasedOnPublicCommit": "c59652a2573eb435013d304ebb6f463f94154da9",
+      "candidateVersion": "0.1.0-alpha.1",
+      "role": "Original local implementation of a passive metric; conceptual reference only, no upstream source copied or dependency installed",
+      "reference": "https://number-flow.barvian.me/",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "src/primitives/AnimatedMetric.tsx",
+          "sha256": "213974feaf340823e1d65b174dbeaab3fe8d3b423ea0138203e22bb4783ecd41"
+        },
+        {
+          "path": "src/styles/animated-metric.css",
+          "sha256": "6ac7c46566aff6a4232b07835c2d2c1991bf6069623aadff87afde33aa303424"
+        },
+        {
+          "path": "src/catalog/animated-metric.manifest.json",
+          "sha256": "e6184496b6d3937d591e6741562cc768b7737acb809fb72d76d1486dfab51928"
+        },
+        {
+          "path": "examples/AnimatedMetricStory.tsx",
+          "sha256": "6473a4afce68771cac00b6558ad4297cfb5acb315352d7c6e8eff817d04b43bf"
+        }
+      ]
+    }
   ]
 }

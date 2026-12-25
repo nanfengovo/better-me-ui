@@ -1,8 +1,8 @@
 {
   "name": "@better-me/ui",
-  "version": "0.1.0-alpha.0",
+  "version": "0.1.0-alpha.1",
   "private": true,
-  "description": "Pre-release controlled Radio primitive, safe themes and semantic catalog for multi-adapter UI.",
+  "description": "Pre-release controlled Radio and passive AnimatedMetric primitives, safe themes and semantic catalogs for multi-adapter UI.",
   "type": "module",
   "license": "Apache-2.0",
   "sideEffects": [
@@ -29,11 +29,18 @@
     },
     "./catalog.json": "./dist/src/catalog/radio.manifest.json",
     "./styles.css": "./dist/src/styles/radio.css",
-    "./catalog/provenance.json": "./dist/src/catalog/provenance.json"
+    "./catalog/provenance.json": "./dist/src/catalog/provenance.json",
+    "./animated-metric": {
+      "types": "./dist/src/primitives/AnimatedMetric.d.ts",
+      "import": "./dist/src/primitives/AnimatedMetric.js"
+    },
+    "./animated-metric.css": "./dist/src/styles/animated-metric.css",
+    "./catalog/animated-metric.json": "./dist/src/catalog/animated-metric.manifest.json"
   },
   "files": [
     "dist/src",
     "README.md",
+    "docs/animated-metric.md",
     "LICENSE",
     "NOTICE",
     "licenses"

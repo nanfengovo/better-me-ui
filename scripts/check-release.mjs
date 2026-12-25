@@ -10,6 +10,9 @@ const allowedSourceFiles = [
   "src/primitives/Radio.tsx","src/primitives/TrustedRadioItem.tsx","src/styles/radio.css",
   "src/themes/index.ts","src/themes/workspace-theme.ts","src/themes/workspace-theme.json",
   "tests/radio.test.mjs","tests/themes.test.mjs",
+  "docs/animated-metric.md","examples/AnimatedMetricStory.tsx",
+  "src/primitives/AnimatedMetric.tsx","src/styles/animated-metric.css","src/catalog/animated-metric.manifest.json",
+  "tests/animated-metric.test.mjs",
 ];
 const ignoredTop = new Set([".git","node_modules","dist",".pack"]);
 const observed = [];
